@@ -2,7 +2,6 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import airplaneRunway from '../assest/airplane-runway.webp'
 import femalePilot from '../assest/female-airliner-uniform-flying-airplane-with-cockpit-command-buttons-cabin-dashboard-pushing-engine-radar-switch-control-panel-board-fly-jet-with-traffic-navigation.webp'
-import womanCopilot from '../assest/woman-copilot-uniform-flying-airplane-with-cockpit-command-buttons-cabin-dashboard-pushing-engine-radar-switch-control-panel-board-fly-jet-with-traffic-navigation.webp'
 
 const OurFleet = () => {
   const fleetCategories = [

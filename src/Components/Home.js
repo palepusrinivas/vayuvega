@@ -1,12 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import airplaneRunway from '../assest/airplane-runway.webp'
 import confidentPilot from '../assest/confident-pilot-smiling-front-big-plane.webp'
-import pilotPortrait from '../assest/man-wearing-pilot-uniform-aviators-waisthigh-photography-center-photo-airplane-backgr.webp'
-import experiencedPilot from '../assest/posing-camera-experienced-pilot-uniform-standing-outside-near-plane.webp'
-import pilotInCockpit from '../assest/male-pilot-uniform-leaning-seat-while-standing-inside-airplane-flight-cockpit.webp'
 import happyPilot from '../assest/happy-confident-caucasian-pilot-airplane-salon.webp'
-import teamPilots from '../assest/team-diverse-airliners-flying-airplane-with-engine-lever-power-switch-dashboard-command-using-buttons-control-panel-navigation-fly-aircraft-jet-professional-aviation-service.webp'
 import femalePilot from '../assest/female-airliner-uniform-flying-airplane-with-cockpit-command-buttons-cabin-dashboard-pushing-engine-radar-switch-control-panel-board-fly-jet-with-traffic-navigation.webp'
 import studentImage from '../assest/student.avif'
 import student1Image from '../assest/student1.avif'
@@ -96,6 +91,11 @@ const Home = () => {
       rootMargin: '0px 0px -100px 0px'
     }
 
+    // Capture ref values at the start of the effect
+    const heroElement = heroRef.current
+    const statsElement = statsRef.current
+    const journeyElement = journeyRef.current
+
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -149,9 +149,9 @@ const Home = () => {
       }, increment)
     }
 
-    if (heroRef.current) observer.observe(heroRef.current)
-    if (statsRef.current) observer.observe(statsRef.current)
-    if (journeyRef.current) observer.observe(journeyRef.current)
+    if (heroElement) observer.observe(heroElement)
+    if (statsElement) observer.observe(statsElement)
+    if (journeyElement) observer.observe(journeyElement)
 
     // Observe all sections for animations
     const allSections = document.querySelectorAll('section')
@@ -163,9 +163,9 @@ const Home = () => {
     })
 
     return () => {
-      if (heroRef.current) observer.unobserve(heroRef.current)
-      if (statsRef.current) observer.unobserve(statsRef.current)
-      if (journeyRef.current) observer.unobserve(journeyRef.current)
+      if (heroElement) observer.unobserve(heroElement)
+      if (statsElement) observer.unobserve(statsElement)
+      if (journeyElement) observer.unobserve(journeyElement)
       allSections.forEach((section) => observer.unobserve(section))
     }
   }, [animatedStats.pilots])

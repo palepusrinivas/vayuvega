@@ -7,7 +7,6 @@ import pilotInCockpit from '../assest/male-pilot-uniform-leaning-seat-while-stan
 import teamPilots from '../assest/team-diverse-airliners-flying-airplane-with-engine-lever-power-switch-dashboard-command-using-buttons-control-panel-navigation-fly-aircraft-jet-professional-aviation-service.webp'
 import airplaneRunway from '../assest/airplane-runway.webp'
 import happyPilot from '../assest/happy-confident-caucasian-pilot-airplane-salon.webp'
-import InstagramFeed from './InstagramFeed'
 import InstagramEmbed from './InstagramEmbed'
 
 const SectionLabel = ({ children }) => (

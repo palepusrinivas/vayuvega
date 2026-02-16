@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react'
 import SEO from './SEO'
-import airplaneRunway from '../assest/airplane-runway.webp'
 import confidentPilot from '../assest/confident-pilot-smiling-front-big-plane.webp'
 import happyPilot from '../assest/happy-confident-caucasian-pilot-airplane-salon.webp'
 

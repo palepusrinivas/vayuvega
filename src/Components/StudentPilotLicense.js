@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import airplaneRunway from '../assest/airplane-runway.webp'
 import pilotInCockpit from '../assest/student.avif'
 import confidentPilot from '../assest/confident-pilot-smiling-front-big-plane.webp'
-import teamPilots from '../assest/team-diverse-airliners-flying-airplane-with-engine-lever-power-switch-dashboard-command-using-buttons-control-panel-navigation-fly-aircraft-jet-professional-aviation-service.webp'
 
 const StudentPilotLicense = () => {
   const [isVisible, setIsVisible] = useState({})

@@ -1,9 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import womanCopilot from '../assest/woman-copilot-uniform-flying-airplane-with-cockpit-command-buttons-cabin-dashboard-pushing-engine-radar-switch-control-panel-board-fly-jet-with-traffic-navigation.webp'
-import pilotInCockpit from '../assest/male-pilot-uniform-leaning-seat-while-standing-inside-airplane-flight-cockpit.webp'
 import confidentPilot from '../assest/confident-pilot-smiling-front-big-plane.webp'
-import airplaneRunway from '../assest/airplane-runway.webp'
 import teamPilots from '../assest/cpl.jpg'
 
 const CommericalPilotLicense = () => {
