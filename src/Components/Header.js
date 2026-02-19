@@ -503,6 +503,22 @@ const Header = () => {
             >
               Contact Us
             </Link>
+          
+            <Link 
+              to="/TrainingProgram" 
+              className={`relative px-4 xl:px-6 py-2.5 xl:py-3 text-sm xl:text-base font-bold transition-all duration-300 rounded-lg whitespace-nowrap bg-gradient-to-r from-brand-primary-600 via-brand-primary-700 to-brand-secondary-600 text-white hover:from-brand-primary-700 hover:via-brand-primary-800 hover:to-brand-secondary-700 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-0.5 transform ${
+                isTrainingActive ? 'ring-2 ring-brand-primary-300 ring-offset-2' : ''
+              }`}
+            >
+              <span className="flex items-center justify-end gap-2">
+                Training Programs
+                <svg className="w-4 h-4 xl:w-5 xl:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </span>
+            </Link>
+           
+
           </div>
 
           {/* Mobile Menu Button */}
@@ -814,6 +830,7 @@ const Header = () => {
                 </Link>
               </div>
               
+              
               <div className="border-t border-brand-neutral-200 pt-3 mt-3">
                 <Link
                   to="/ContactUs"
@@ -828,6 +845,25 @@ const Header = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
                   Contact Us
+                </Link>
+              </div>
+                <div className="border-t border-brand-neutral-200 pt-3 mt-3">
+                <Link
+                  to="/TrainingProgram"
+                  className={`flex items-center justify-between px-4 py-3 sm:py-3.5 text-sm sm:text-base font-bold rounded-xl transition-all duration-300 ease-out bg-gradient-to-r from-brand-primary-600 via-brand-primary-700 to-brand-secondary-600 text-white hover:from-brand-primary-700 hover:via-brand-primary-800 hover:to-brand-secondary-700 shadow-lg active:scale-95 ${
+                    isTrainingActive ? 'ring-2 ring-brand-primary-300 ring-offset-2' : ''
+                  }`}
+                  onClick={closeMenu}
+                >
+                  <span className="flex items-center">
+                    <svg className="h-5 w-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                    Training Programs
+                  </span>
+                  <svg className="h-5 w-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
                 </Link>
               </div>
             </div>

@@ -465,18 +465,16 @@ const Home = () => {
               ].map((advantage, index) => (
                 <div
                   key={index}
-                  className={`bg-white rounded-3xl p-12 shadow-2xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-[1.02] group ${
-                    advantage.highlight ? 'border-2 border-brand-primary-500 shadow-brand-primary-500/30 ring-4 ring-brand-primary-500/10 hover:ring-brand-primary-500/20' : 'border-2 border-slate-200 hover:border-brand-primary-300'
-                  } ${
+                  className={`bg-white rounded-3xl p-12 shadow-md hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-[1.02] group cursor-pointer border-2 border-slate-200 hover:border-brand-primary-500 hover:ring-4 hover:ring-brand-primary-500/20 ${
                     isVisible.pathway ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
                   }`}
                   style={{transitionDelay: `${index * 150}ms`}}
                 >
                   <div className="flex items-start gap-10">
-                    <div className="w-20 h-20 bg-gradient-to-br from-brand-secondary-500 via-brand-secondary-600 to-brand-primary-600 rounded-2xl flex items-center justify-center text-4xl flex-shrink-0 shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                    <div className="w-20 h-20 bg-gradient-to-br from-brand-secondary-500 via-brand-secondary-600 to-brand-primary-600 rounded-2xl flex items-center justify-center text-4xl flex-shrink-0 shadow-md group-hover:shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
                       {advantage.icon}
                     </div>
-                    <div>
+                    <div className="flex-1">
                       <h3 className="text-xl font-bold text-slate-900 mb-4 leading-tight group-hover:text-brand-primary-600 transition-colors duration-300">
                         {advantage.title}
                       </h3>
@@ -717,16 +715,18 @@ const Home = () => {
               >
                 {[
                   { icon: '✈️', title: 'Modern Aircraft Fleet', description: 'Train on advanced aircraft equipped with modern avionics and safety systems.' },
+                  { icon: '🛫', title: 'Real-Time Flight Simulation', description: 'Practice in high-precision simulators that replicate real cockpit environments and emergency scenarios.' },
+                  { icon: '🌍', title: 'Global Aviation Standards', description: 'Training aligned with DGCA and international aviation regulations to prepare you for global opportunities.' },
                   { icon: '📚', title: 'Advanced Classrooms', description: 'Interactive learning environments with comprehensive training materials and technology.' },
                   { icon: '🛡️', title: 'Safety First', description: 'Every aspect of training prioritizes safety. Learn industry-standard safety protocols.' }
                 ].map((feature, index) => (
-                  <div key={index} className="flex items-start gap-4 sm:gap-6 md:gap-8 lg:gap-10 group hover:-translate-x-2 transition-all duration-500">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 bg-gradient-to-br from-brand-secondary-500 via-brand-secondary-600 to-brand-primary-600 rounded-xl sm:rounded-2xl flex items-center justify-center text-2xl sm:text-3xl flex-shrink-0 shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                  <div key={index} className="flex items-start gap-4 sm:gap-6 md:gap-8 lg:gap-10 group cursor-pointer p-4 sm:p-5 md:p-6 rounded-2xl hover:bg-white hover:shadow-lg hover:-translate-x-2 transition-all duration-500 border-2 border-transparent hover:border-brand-primary-100">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 bg-gradient-to-br from-brand-secondary-500 via-brand-secondary-600 to-brand-primary-600 rounded-xl sm:rounded-2xl flex items-center justify-center text-2xl sm:text-3xl flex-shrink-0 shadow-lg group-hover:shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
                       {feature.icon}
                     </div>
-                    <div>
-                      <h3 className="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3 leading-tight group-hover:text-brand-primary-600 transition-colors duration-300">{feature.title}</h3>
-                      <p className="text-slate-600 leading-relaxed text-sm sm:text-base group-hover:text-slate-700 transition-colors duration-300">
+                    <div className="flex-1">
+                      <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 mb-2 sm:mb-3 leading-tight group-hover:text-brand-primary-600 transition-colors duration-300">{feature.title}</h3>
+                      <p className="text-slate-600 leading-relaxed text-sm sm:text-base md:text-lg group-hover:text-slate-700 transition-colors duration-300">
                         {feature.description}
                       </p>
                     </div>

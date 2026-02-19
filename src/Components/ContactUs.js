@@ -100,9 +100,9 @@ const ContactUs = () => {
         </svg>
       ),
       title: 'Phone',
-      content: '+91 78605 09505',
+      content: '+91 63033 91704',
       description: 'Mon–Sat, 9:00 AM – 6:00 PM',
-      link: 'tel:+917860509505',
+      link: 'tel:+916303391704',
     },
     {
       icon: (
@@ -147,9 +147,9 @@ const ContactUs = () => {
                 isVisible.hero ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
               }`}
             >
-              <p className="text-brand-secondary-400 font-semibold text-sm uppercase tracking-widest mb-4">
+              {/* <p className="text-brand-secondary-400 font-semibold text-sm uppercase tracking-widest mb-4">
                 Get in touch
-              </p>
+              </p> */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight leading-tight mb-5">
                 Start your aviation journey
               </h1>
@@ -158,13 +158,13 @@ const ContactUs = () => {
               </p>
               <div className="flex flex-wrap gap-3">
                 <a
-                  href="tel:+917860509505"
+                  href="tel:+916303391704"
                   className="inline-flex items-center gap-2 px-5 py-3 bg-white text-slate-900 font-semibold text-sm rounded-lg hover:bg-slate-100 transition-colors shadow-lg"
                 >
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
-                  +91 78605 09505
+                  +91 63033 91704
                 </a>
                 <a
                   href="mailto:contact@vvaa.in"
@@ -407,10 +407,10 @@ const ContactUs = () => {
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <a
-                  href="tel:+917860509505"
+                  href="tel:+916303391704"
                   className="inline-flex items-center gap-2 px-6 py-3 bg-brand-primary-600 hover:bg-brand-primary-500 text-white font-semibold rounded-lg transition-colors"
                 >
-                  Call +91 78605 09505
+                  Call +91 63033 91704
                 </a>
                 <a
                   href="mailto:contact@vvaa.in"

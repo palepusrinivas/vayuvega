@@ -682,12 +682,12 @@ const AboutUs = () => {
                     </svg>
                   </span>
                 </Link>
-                <Link
+                {/* <Link
                   to="/TrainingProgram"
                   className="w-full sm:w-auto px-8 sm:px-10 py-3 sm:py-4 bg-transparent border-2 border-white/50 text-white font-bold text-sm sm:text-base rounded-xl hover:bg-white/10 hover:border-white transition-all duration-300 shadow-xl hover:-translate-y-1 transform backdrop-blur-sm text-center"
                 >
                   Explore Programs
-                </Link>
+                </Link> */}
               </div>
 
               {/* <p className="mt-10 text-sm text-white/80">
