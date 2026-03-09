@@ -123,7 +123,7 @@ const CPLExamFormat = () => {
               {/* Content */}
               <div className="order-1 lg:order-2">
                 <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-8 md:p-10 shadow-xl border border-brand-neutral-200">
-                  <p className="text-sm md:text-base text-brand-neutral-700 leading-relaxed">
+                  <p className="text-sm text-justify md:text-base text-brand-neutral-700 leading-relaxed">
                     The CPL theory exam includes a greater range of subjects compared to the PPL exam. It covers <span className="text-brand-primary-700">9 comprehensive subjects</span> designed to assess your theoretical knowledge required for professional commercial flight operations.
                   </p>
                 </div>
@@ -432,38 +432,38 @@ const CPLExamFormat = () => {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {/* General Eligibility */}
-              <div className="bg-white rounded-2xl shadow-xl p-8 border-2 border-brand-primary-200">
+              <div className="bg-white rounded-2xl shadow-xl p-8 border-2 border-brand-secondary-200">
                 <div className="flex items-center mb-6">
-                  <div className="bg-gradient-to-br from-brand-primary-700 to-brand-primary-800 rounded-xl p-4 mr-4 shadow-lg">
+                  <div className="bg-gradient-to-br from-brand-secondary-600 to-brand-secondary-700 rounded-xl p-4 mr-4 shadow-lg">
                     <svg className="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                     </svg>
                   </div>
-                  <h4 className="text-sm md:text-base font-normal text-brand-neutral-900">General Eligibility</h4>
+                  <h4 className="text-sm md:text-base font-bold text-brand-neutral-900">General Eligibility</h4>
                 </div>
-                <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
+                <div className="h-px bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
                 <ul className="space-y-4">
                   <li className="flex items-start">
-                    <span className="text-brand-primary-600 mr-3 mt-1 font-normal text-lg">✓</span>
-                    <div className="text-sm">
-                      <span className="text-brand-neutral-900">Age:</span> The candidate must be at least <span className="text-brand-primary-700">18 years old</span>.
+                    <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
+                    <div>
+                      <span className="text-justify text-brand-neutral-900">Age:</span> The candidate must be at least <span className="text-brand-secondary-600">18 years old</span>.
                     </div>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-brand-primary-600 mr-3 mt-1 font-normal text-lg">✓</span>
-                    <div className="text-sm">
-                      <span className="text-brand-neutral-900">Medical Fitness:</span> The candidate must hold a valid <span className="text-brand-primary-700">Class 1 Medical Certificate</span> issued by a DGCA-authorized medical examiner.
+                    <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
+                    <div className='text-justify'>
+                      <span className="  text-brand-neutral-900">Medical Fitness:</span> The candidate must hold a valid <span className="text-brand-secondary-600">Class 1 Medical Certificate</span> issued by a DGCA-authorized medical examiner.
                     </div>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-brand-primary-600 mr-3 mt-1 font-normal text-lg">✓</span>
-                    <div className="text-sm">
-                      <span className="text-brand-neutral-900">Educational Qualification:</span> The candidate must have passed at least the <span className="text-brand-primary-700">10+2 level</span> of education with Physics and Mathematics from a recognized board.
+                    <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
+                    <div className='text-justify'>
+                      <span className="text-brand-neutral-900">Educational Qualification:</span> The candidate must have passed at least the <span className="text-brand-secondary-600">10+2 level</span> of education with Physics and Mathematics from a recognized board.
                     </div>
                   </li>
                   <li className="flex items-start">
-                    <span className="text-brand-primary-600 mr-3 mt-1 font-normal text-lg">✓</span>
-                    <div className="text-sm">
+                    <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
+                    <div className='text-justify'>
                       <span className="text-brand-neutral-900">Language Proficiency:</span> The candidate must be proficient in English (spoken and written), as it is the language of communication in aviation.
                     </div>
                   </li>
@@ -478,7 +478,7 @@ const CPLExamFormat = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
                     </svg>
                   </div>
-                  <h4 className="text-sm md:text-base font-normal text-brand-neutral-900">Flying Experience Requirements</h4>
+                  <h4 className="text-sm md:text-base font-bold text-brand-neutral-900">Flying Experience Requirements</h4>
                 </div>
                 <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
                 <p className="text-base text-brand-neutral-700 mb-4">
@@ -517,7 +517,7 @@ const CPLExamFormat = () => {
                 <div className="mt-6 pt-6 border-t border-brand-neutral-200">
                   <h5 className="font-normal text-brand-neutral-900 mb-3 text-base">Examination:</h5>
                   <p className="text-brand-neutral-700 mb-2 text-sm">The candidate must pass the DGCA's written exams in the following subjects:</p>
-                  <p className="text-xs text-brand-neutral-600 mb-3">Air Regulations, Aviation Meteorology, Air Navigation, Technical Block (Aircraft and Engine), Radio Telephony (RT)</p>
+                  <p className="text-brand-neutral-700 mb-2 text-sm">Air Regulations, Aviation Meteorology, Air Navigation, Technical Block (Aircraft and Engine), Radio Telephony (RT)</p>
                   <p className="text-brand-neutral-700 text-sm"><span>Skill Test:</span> After meeting the required flight hours and passing the theoretical exams, the candidate must undergo a flight test (Skill Test) conducted by a DGCA examiner.</p>
                 </div>
               </div>

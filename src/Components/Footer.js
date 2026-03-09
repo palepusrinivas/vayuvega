@@ -55,7 +55,7 @@ const Footer = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
-                <p className="text-xs sm:text-sm leading-relaxed">
+                <p className="text-xs sm:text-sm  text-gray-300 leading-relaxed">
                   5th floor, Blumoon tower, Begumpet Rd, Begumpet, Hyderabad, Telangana 500016
                 </p>
               </div>
@@ -169,7 +169,7 @@ const Footer = () => {
               className="h-20 w-auto opacity-30 filter grayscale hover:opacity-50 transition-opacity duration-300"
             />
           </div>
-          <p className="text-sm relative z-10 pt-4">
+          <p className="text-sm relative text-gray-300 z-10 pt-4">
             Copyright © {new Date().getFullYear()} | Vayu Vega Aviation Academy
           </p>
         </div>

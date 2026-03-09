@@ -164,10 +164,10 @@ const SingleEngineAircraft = () => {
                   <h2 className="text-sm md:text-base font-bold text-brand-neutral-900 mb-6">
                     Training Excellence Starts Here
                   </h2>
-                  <p className="text-sm md:text-base text-brand-neutral-700 leading-relaxed mb-4">
+                  <p className="text-sm text-justify md:text-base text-brand-neutral-700 leading-relaxed mb-4">
                     These single-engine aircraft form the backbone of flight training in India, offering students the opportunity to build fundamental flying skills before progressing to more advanced aircraft.
                   </p>
-                  <p className="text-base text-brand-neutral-700 leading-relaxed">
+                  <p className="text-base text-justify text-brand-neutral-700 leading-relaxed">
                     Whether it's the compact Cessna 152, the versatile Cessna 172, or the rugged Piper Cherokee, each of these aircraft is designed to provide a stable and reliable platform for both beginner and intermediate flight training.
                   </p>
                 </div>
@@ -217,7 +217,7 @@ const SingleEngineAircraft = () => {
                     </div>
 
                     {/* Content Section */}
-                    <div className="lg:col-span-2 p-8 md:p-10 order-1 lg:order-2">
+                    <div className="lg:col-span-2 p-8 text-justify md:p-10 order-1 lg:order-2">
                       <div className={`inline-block px-4 py-2 rounded-full text-sm font-normal mb-4 ${
                         item.color === 'brand-secondary' 
                           ? 'bg-brand-secondary-100 text-brand-secondary-700' 

@@ -68,7 +68,7 @@ const CommericalPilotLicense = () => {
                 Commercial Pilot License (CPL)
               </h1>
               <div className="w-24 h-1 bg-white/50 mx-auto rounded-full mb-6"></div>
-              <h2 className="text-base md:text-lg lg:text-2xl font-bold text-brand-primary-100">
+              <h2 className="text-base  md:text-lg lg:text-2xl font-bold text-brand-primary-100">
                 Professional Ground School Training Program
               </h2>
             </div>
@@ -110,11 +110,11 @@ const CommericalPilotLicense = () => {
               {/* Content */}
               <div className="order-1 lg:order-2">
                 <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-8 md:p-10 shadow-xl border border-brand-neutral-200">
-                  <p className="text-sm md:text-base text-brand-neutral-700 leading-relaxed mb-6">
+                  <p className="text-sm text-justify md:text-base text-brand-neutral-700 leading-relaxed mb-6">
                     The <span className="text-brand-primary-700">Commercial Pilot License (CPL)</span> is a professional qualification that permits the holder to act as a pilot of an aircraft and be paid for their work. Before taking to the skies commercially, every aspiring pilot must undergo comprehensive Ground School training, covering <span className="text-brand-primary-700">9 core theoretical subjects</span> as prescribed by the Directorate General of Civil Aviation (DGCA), India.
                   </p>
                   <div className="h-px bg-gradient-to-r from-transparent via-brand-primary-300 to-transparent my-6"></div>
-                  <p className="text-sm md:text-base text-brand-neutral-700 leading-relaxed">
+                  <p className="text-sm text-justify md:text-base text-brand-neutral-700 leading-relaxed">
                     CPL Ground School forms the academic backbone of a commercial pilot's training, ensuring a thorough understanding of aviation rules, aircraft systems, meteorology, navigation, and safety protocols.
                   </p>
                 </div>
@@ -145,22 +145,22 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-bold text-brand-neutral-900 group-hover:text-brand-primary-700 transition-colors">Air Regulations</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Air Regulations</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Learn the laws governing aviation and flight operations in Indian and international airspace.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Learn the laws governing aviation and flight operations in Indian and international airspace.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-700 ml-4">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-900 ml-4">
                   <li className="flex items-start"><span className="text-brand-primary-600 mr-2 mt-1">✓</span><span>ICAO & DGCA roles and responsibilities</span></li>
                   <li className="flex items-start"><span className="text-brand-primary-600 mr-2 mt-1">✓</span><span>Civil Aviation Requirements (CARs)</span></li>
                   <li className="flex items-start"><span className="text-brand-primary-600 mr-2 mt-1">✓</span><span>Licensing, logbooks, and pilot responsibilities</span></li>
@@ -181,18 +181,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-bold text-brand-neutral-900 group-hover:text-brand-primary-600 transition-colors">Air Navigation</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Air Navigation</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Master navigational techniques for accurate route planning, execution, and safety assurance.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Master navigational techniques for accurate route planning, execution, and safety assurance.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -218,18 +218,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900 group-hover:text-brand-primary-600 transition-colors">Aviation Meteorology</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Aviation Meteorology</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Understand weather patterns and apply meteorological knowledge to flight planning and in-flight decision-making.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand weather patterns and apply meteorological knowledge to flight planning and in-flight decision-making.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -254,18 +254,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900 group-hover:text-brand-primary-700 transition-colors">Aircraft Technical General (ATG)</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Aircraft Technical General (ATG)</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Gain deep insights into the mechanical and electronic systems of various aircraft types.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Gain deep insights into the mechanical and electronic systems of various aircraft types.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -290,18 +290,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900 group-hover:text-brand-primary-800 transition-colors">Aircraft Specific (Type Technical)</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Aircraft Specific (Type Technical)</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Study in detail the aircraft used for CPL flight training (e.g., Cessna 172, DA-42, Piper Seneca).</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Study in detail the aircraft used for CPL flight training (e.g., Cessna 172, DA-42, Piper Seneca).</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -324,18 +324,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.212 0" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900 group-hover:text-brand-primary-600 transition-colors">Radio Telephony – RT (Restricted/General)</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Radio Telephony – RT (Restricted/General)</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Communicate confidently and clearly with Air Traffic Control using ICAO-standard phraseology.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Communicate confidently and clearly with Air Traffic Control using ICAO-standard phraseology.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -358,18 +358,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900 group-hover:text-brand-primary-600 transition-colors">Air Navigation Radio Aids</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Air Navigation Radio Aids</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Focus on the technical and operational use of radio navigation aids used in IFR/VFR flying.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Focus on the technical and operational use of radio navigation aids used in IFR/VFR flying.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -392,18 +392,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900 group-hover:text-brand-primary-700 transition-colors">Flight Planning and Performance</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Flight Planning and Performance</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Efficiently plan and calculate aircraft performance for safe operations under varying conditions.</p>
+                <p className="text-lg text-brand-neutral-900 leading-relaxed ml-4">Efficiently plan and calculate aircraft performance for safe operations under varying conditions.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -426,18 +426,18 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900 group-hover:text-brand-primary-800 transition-colors">Human Performance & Limitations (HPL)</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Human Performance & Limitations (HPL)</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-base text-brand-neutral-700 leading-relaxed ml-4">Understand the physiological and psychological factors affecting pilot performance.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand the physiological and psychological factors affecting pilot performance.</p>
               </div>
               <div>
-                <h5 className="text-base font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -469,7 +469,7 @@ const CommericalPilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h4 className="text-sm md:text-base font-normal text-brand-neutral-900">Duration</h4>
+                <h4 className="text-sm md:text-base font-bold text-brand-neutral-900">Duration</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <p className="text-sm md:text-base text-brand-neutral-700 leading-relaxed mb-4">
@@ -489,7 +489,7 @@ const CommericalPilotLicense = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                 </svg>
               </div>
-              <h4 className="text-sm md:text-base font-normal text-brand-neutral-900">Why Ground School Matters</h4>
+              <h4 className="text-sm md:text-base font-bold text-brand-neutral-900">Why Ground School Matters</h4>
             </div>
             <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
             <p className="text-sm md:text-base text-brand-neutral-800 font-normal mb-6">

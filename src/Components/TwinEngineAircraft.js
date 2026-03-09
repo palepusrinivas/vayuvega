@@ -207,7 +207,7 @@ const TwinEngineAircraft = () => {
                   <h2 className="text-sm md:text-base font-bold text-brand-neutral-900 mb-6">
                     Advanced Multi-Engine Training
                   </h2>
-                  <p className="text-sm md:text-base text-brand-neutral-700 leading-relaxed">
+                  <p className="text-sm text-justify md:text-base text-brand-neutral-700 leading-relaxed">
                     Twin-engine aircraft are essential for advanced flight training, particularly for pilots pursuing a Commercial Pilot License (CPL), Multi-Engine Rating (MER), and Instrument Rating (IR). These aircraft are designed to provide students with the skills required to handle the complexities of flying multi-engine planes, such as engine-out procedures, crosswind landings, and complex navigational systems.
                   </p>
                 </div>
@@ -288,7 +288,7 @@ const TwinEngineAircraft = () => {
                     </div>
 
                     {/* Content Section */}
-                    <div className="lg:col-span-2 p-8 md:p-10 order-1 lg:order-2">
+                    <div className="lg:col-span-2 p-8 text-justify md:p-10 order-1 lg:order-2">
                       <div className="inline-block px-4 py-2 rounded-full text-sm font-normal mb-4 bg-brand-primary-100 text-brand-primary-700">
                         {item.type}
                       </div>
@@ -350,12 +350,12 @@ const TwinEngineAircraft = () => {
                         className="hover:bg-brand-primary-50 transition-colors duration-200"
                       >
                         <td className="px-6 py-4 font-normal text-brand-neutral-900">{spec.aircraft}</td>
-                        <td className="px-6 py-4 text-center text-brand-neutral-700">{spec.maxTakeoffWeight}</td>
-                        <td className="px-6 py-4 text-center text-brand-neutral-700 font-normal">{spec.enginePower}</td>
-                        <td className="px-6 py-4 text-center text-brand-neutral-700 font-normal">{spec.maxSpeed}</td>
-                        <td className="px-6 py-4 text-center text-brand-neutral-700">{spec.cruisingSpeed}</td>
-                        <td className="px-6 py-4 text-center text-brand-neutral-700">{spec.range}</td>
-                        <td className="px-6 py-4 text-center text-brand-neutral-700">{spec.serviceCeiling}</td>
+                        <td className="px-6 py-4 text-center text-brand-neutral-900">{spec.maxTakeoffWeight}</td>
+                        <td className="px-6 py-4 text-center text-brand-neutral-900 font-normal">{spec.enginePower}</td>
+                        <td className="px-6 py-4 text-center text-brand-neutral-900 font-normal">{spec.maxSpeed}</td>
+                        <td className="px-6 py-4 text-center text-brand-neutral-900">{spec.cruisingSpeed}</td>
+                        <td className="px-6 py-4 text-center text-brand-neutral-900">{spec.range}</td>
+                        <td className="px-6 py-4 text-center text-brand-neutral-900">{spec.serviceCeiling}</td>
                       </tr>
                     ))}
                   </tbody>

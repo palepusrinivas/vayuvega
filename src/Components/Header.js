@@ -158,6 +158,8 @@ const Header = () => {
                   dropdownTimeoutRef.current = null
                 }
                 setIsTrainingDropdownOpen(true)
+                setIsExamDropdownOpen(false)
+                setIsFleetDropdownOpen(false)
               }}
               onMouseLeave={() => {
                 dropdownTimeoutRef.current = setTimeout(() => {
@@ -177,9 +179,11 @@ const Header = () => {
                     dropdownTimeoutRef.current = null
                   }
                   setIsTrainingDropdownOpen(true)
+                  setIsExamDropdownOpen(false)
+                  setIsFleetDropdownOpen(false)
                 }}
               >
-                <span  className='font-bold' >Training Programs</span>
+                <span className='font-bold'>Training Programs</span>
                 <svg 
                   className={`h-4 w-4 transition-transform duration-300 ${
                     isTrainingDropdownOpen ? 'rotate-180' : 'group-hover:translate-y-0.5'
@@ -233,7 +237,7 @@ const Header = () => {
                         <span className="font-normal text-brand-primary-600 group-hover:scale-110 transition-transform duration-300">SPL</span>
                         <span className="ml-3 text-brand-neutral-600 group-hover:text-brand-neutral-900 transition-colors duration-300 font-bold">Student Pilot License</span>
                         <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-600 group-hover:translate-x-1 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          {/* <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> */}
                         </svg>
                       </div>
                     </Link>
@@ -246,7 +250,7 @@ const Header = () => {
                         <span className="font-normal text-brand-secondary-600 group-hover:scale-110 transition-transform duration-300">PPL</span>
                         <span className="ml-3 text-brand-neutral-600 group-hover:text-brand-neutral-900 transition-colors duration-300 font-bold">Private Pilot License</span>
                         <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-secondary-600 group-hover:translate-x-1 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          {/* <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> */}
                         </svg>
                       </div>
                     </Link>
@@ -259,7 +263,7 @@ const Header = () => {
                         <span className="font-normal text-brand-primary-800 group-hover:scale-110 transition-transform duration-300">CPL</span>
                         <span className="ml-3 text-brand-neutral-600 group-hover:text-brand-neutral-900 transition-colors duration-300 font-bold">Commercial Pilot License</span>
                         <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-700 group-hover:translate-x-1 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          {/* <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> */}
                         </svg>
                       </div>
                     </Link>
@@ -278,6 +282,8 @@ const Header = () => {
                   dropdownTimeoutRef.current = null
                 }
                 setIsExamDropdownOpen(true)
+                setIsTrainingDropdownOpen(false)
+                setIsFleetDropdownOpen(false)
               }}
               onMouseLeave={() => {
                 dropdownTimeoutRef.current = setTimeout(() => {
@@ -297,6 +303,8 @@ const Header = () => {
                     dropdownTimeoutRef.current = null
                   }
                   setIsExamDropdownOpen(true)
+                  setIsTrainingDropdownOpen(false)
+                  setIsFleetDropdownOpen(false)
                 }}
               >
                 <span className='font-bold'>Exam Format & Regulation</span>
@@ -353,7 +361,7 @@ const Header = () => {
                         <span className="font-normal text-brand-secondary-600 group-hover:scale-110 transition-transform duration-300">PPL</span>
                         <span className="ml-3 text-brand-neutral-600 group-hover:text-brand-neutral-900 transition-colors duration-300 font-bold">PPL Exam Format</span>
                         <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-secondary-600 group-hover:translate-x-1 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          {/* <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> */}
                         </svg>
                       </div>
                     </Link>
@@ -366,7 +374,7 @@ const Header = () => {
                         <span className="font-normal text-brand-primary-800 group-hover:scale-110 transition-transform duration-300">CPL</span>
                         <span className="ml-3 text-brand-neutral-600 group-hover:text-brand-neutral-900 transition-colors duration-300 font-bold">CPL Exam Format</span>
                         <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-700 group-hover:translate-x-1 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          {/* <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> */}
                         </svg>
                       </div>
                     </Link>
@@ -385,6 +393,8 @@ const Header = () => {
                   dropdownTimeoutRef.current = null
                 }
                 setIsFleetDropdownOpen(true)
+                setIsTrainingDropdownOpen(false)
+                setIsExamDropdownOpen(false)
               }}
               onMouseLeave={() => {
                 dropdownTimeoutRef.current = setTimeout(() => {
@@ -404,9 +414,11 @@ const Header = () => {
                     dropdownTimeoutRef.current = null
                   }
                   setIsFleetDropdownOpen(true)
+                  setIsTrainingDropdownOpen(false)
+                  setIsExamDropdownOpen(false)
                 }}
               >
-                <span className='font-bold'>Our Fleet</span>
+                <span className='font-bold'> Fleet</span>
                 <svg 
                   className={`h-4 w-4 transition-transform duration-300 ${
                     isFleetDropdownOpen ? 'rotate-180' : 'group-hover:translate-y-0.5'
@@ -460,7 +472,7 @@ const Header = () => {
                         <span className="font-normal text-brand-primary-600 group-hover:scale-110 transition-transform duration-300">Single Engine</span>
                         <span className="ml-3 text-brand-neutral-600 group-hover:text-brand-neutral-900 transition-colors duration-300 font-bold">Aircraft</span>
                         <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-600 group-hover:translate-x-1 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          {/* <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> */}
                         </svg>
                       </div>
                     </Link>
@@ -473,7 +485,7 @@ const Header = () => {
                         <span className="font-normal text-brand-primary-800 group-hover:scale-110 transition-transform duration-300">Twin Engine</span>
                         <span className="ml-3 text-brand-neutral-600 group-hover:text-brand-neutral-900 transition-colors duration-300 font-bold">Aircraft</span>
                         <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-700 group-hover:translate-x-1 transition-all duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                          {/* <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" /> */}
                         </svg>
                       </div>
                     </Link>
@@ -504,7 +516,7 @@ const Header = () => {
               Contact Us
             </Link>
           
-            <Link 
+            {/* <Link 
               to="/TrainingProgram" 
               className={`relative px-4 xl:px-6 py-2.5 xl:py-3 text-sm xl:text-base font-bold transition-all duration-300 rounded-lg whitespace-nowrap bg-gradient-to-r from-brand-primary-600 via-brand-primary-700 to-brand-secondary-600 text-white hover:from-brand-primary-700 hover:via-brand-primary-800 hover:to-brand-secondary-700 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-0.5 transform ${
                 isTrainingActive ? 'ring-2 ring-brand-primary-300 ring-offset-2' : ''
@@ -516,7 +528,7 @@ const Header = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
               </span>
-            </Link>
+            </Link> */}
            
 
           </div>
@@ -622,7 +634,16 @@ const Header = () => {
               {/* Mobile Training Programs Dropdown */}
               <div className="border-t border-brand-neutral-200 pt-3 mt-3">
                 <button
-                  onClick={() => setIsTrainingDropdownOpen(!isTrainingDropdownOpen)}
+                  onClick={() => {
+                    setIsTrainingDropdownOpen(prev => {
+                      const next = !prev
+                      if (next) {
+                        setIsExamDropdownOpen(false)
+                        setIsFleetDropdownOpen(false)
+                      }
+                      return next
+                    })
+                  }}
                   className={`w-full flex items-center justify-between px-4 py-2.5 sm:py-3 text-sm sm:text-base font-normal rounded-xl transition-all duration-200 ease-out bg-white ${
                     isTrainingActive
                       ? 'text-brand-primary-600 bg-brand-primary-50 border-l-4 border-brand-primary-600 shadow-sm' 
@@ -661,9 +682,6 @@ const Header = () => {
                     >
                       <span className="font-normal text-brand-primary-600 mr-2 min-w-[45px] group-hover:scale-110 transition-transform duration-300">SPL</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs sm:text-sm">Student Pilot License</span>
-                      <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-600 group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
                     </Link>
                     <Link
                       to="/PrivatePilotLicense"
@@ -672,9 +690,6 @@ const Header = () => {
                     >
                       <span className="font-normal text-brand-secondary-600 mr-2 min-w-[45px] group-hover:scale-110 transition-transform duration-300">PPL</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs sm:text-sm">Private Pilot License</span>
-                      <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-secondary-600 group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
                     </Link>
                     <Link
                       to="/CommericalPilotLicense"
@@ -683,9 +698,6 @@ const Header = () => {
                     >
                       <span className="font-normal text-brand-primary-800 mr-2 min-w-[45px] group-hover:scale-110 transition-transform duration-300">CPL</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs sm:text-sm">Commercial Pilot License</span>
-                      <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-700 group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
                     </Link>
                   </div>
                 </div>
@@ -694,7 +706,16 @@ const Header = () => {
               {/* Mobile Exam Format & Regulation Dropdown */}
               <div className="border-t border-brand-neutral-200 pt-3 mt-3">
                 <button
-                  onClick={() => setIsExamDropdownOpen(!isExamDropdownOpen)}
+                  onClick={() => {
+                    setIsExamDropdownOpen(prev => {
+                      const next = !prev
+                      if (next) {
+                        setIsTrainingDropdownOpen(false)
+                        setIsFleetDropdownOpen(false)
+                      }
+                      return next
+                    })
+                  }}
                   className={`w-full flex items-center justify-between px-4 py-2.5 sm:py-3 text-sm sm:text-base font-normal rounded-xl transition-all duration-200 ease-out bg-white ${
                     isExamActive
                       ? 'text-brand-primary-600 bg-brand-primary-50 border-l-4 border-brand-primary-600 shadow-sm' 
@@ -733,9 +754,6 @@ const Header = () => {
                     >
                       <span className="font-normal text-brand-secondary-600 mr-2 min-w-[45px] group-hover:scale-110 transition-transform duration-300">PPL</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs sm:text-sm">PPL Exam Format</span>
-                      <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-secondary-600 group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
                     </Link>
                     <Link
                       to="/CPLExamFormat"
@@ -744,9 +762,6 @@ const Header = () => {
                     >
                       <span className="font-normal text-brand-primary-800 mr-2 min-w-[45px] group-hover:scale-110 transition-transform duration-300">CPL</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs sm:text-sm">CPL Exam Format</span>
-                      <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-700 group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
                     </Link>
                   </div>
                 </div>
@@ -755,7 +770,16 @@ const Header = () => {
               {/* Mobile Our Fleet Dropdown */}
               <div className="border-t border-brand-neutral-200 pt-3 mt-3">
                 <button
-                  onClick={() => setIsFleetDropdownOpen(!isFleetDropdownOpen)}
+                  onClick={() => {
+                    setIsFleetDropdownOpen(prev => {
+                      const next = !prev
+                      if (next) {
+                        setIsTrainingDropdownOpen(false)
+                        setIsExamDropdownOpen(false)
+                      }
+                      return next
+                    })
+                  }}
                   className={`w-full flex items-center justify-between px-4 py-2.5 sm:py-3 text-sm sm:text-base font-normal rounded-xl transition-all duration-200 ease-out bg-white ${
                     isFleetActive
                       ? 'text-brand-primary-600 bg-brand-primary-50 border-l-4 border-brand-primary-600 shadow-sm' 
@@ -794,9 +818,6 @@ const Header = () => {
                     >
                       <span className="font-normal text-brand-primary-600 mr-2 min-w-[45px] group-hover:scale-110 transition-transform duration-300">SE</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs sm:text-sm">Single Engine Aircraft</span>
-                      <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-600 group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
                     </Link>
                     <Link
                       to="/TwinEngineAircraft"
@@ -805,9 +826,6 @@ const Header = () => {
                     >
                       <span className="font-normal text-brand-primary-800 mr-2 min-w-[45px] group-hover:scale-110 transition-transform duration-300">TE</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs sm:text-sm">Twin Engine Aircraft</span>
-                      <svg className="ml-auto h-4 w-4 text-brand-neutral-400 group-hover:text-brand-primary-700 group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
                     </Link>
                   </div>
                 </div>
@@ -848,7 +866,7 @@ const Header = () => {
                 </Link>
               </div>
                 <div className="border-t border-brand-neutral-200 pt-3 mt-3">
-                <Link
+                {/* <Link
                   to="/TrainingProgram"
                   className={`flex items-center justify-between px-4 py-3 sm:py-3.5 text-sm sm:text-base font-bold rounded-xl transition-all duration-300 ease-out bg-gradient-to-r from-brand-primary-600 via-brand-primary-700 to-brand-secondary-600 text-white hover:from-brand-primary-700 hover:via-brand-primary-800 hover:to-brand-secondary-700 shadow-lg active:scale-95 ${
                     isTrainingActive ? 'ring-2 ring-brand-primary-300 ring-offset-2' : ''
@@ -864,7 +882,7 @@ const Header = () => {
                   <svg className="h-5 w-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                   </svg>
-                </Link>
+                </Link> */}
               </div>
             </div>
           </div>

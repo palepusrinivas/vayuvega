@@ -7,9 +7,12 @@ import studentImage from '../assest/student.avif'
 import student1Image from '../assest/student1.avif'
 import pplImage from '../assest/ppl.jpg'
 import cplImage from '../assest/cpl.jpg'
-import video1 from '../assest/vayu vega video1.mp4'
-import video2 from '../assest/vayu video2.mp4'
-import video3 from '../assest/vayu vega video3.mp4'
+import video1 from '../assest/veguvegavideo2.mp4'
+import video2 from '../assest/vagu2.mov'
+import video3 from '../assest/student video.mp4'
+import InstagramEmbed from './InstagramEmbed'
+
+
 
 const Home = () => {
   const [currentSlide, setCurrentSlide] = useState(0)
@@ -26,6 +29,7 @@ const Home = () => {
   const heroRef = useRef(null)
   const statsRef = useRef(null)
   const journeyRef = useRef(null)
+  const instagramRef = useRef(null)
 
   const slides = [
     {
@@ -95,6 +99,7 @@ const Home = () => {
     const heroElement = heroRef.current
     const statsElement = statsRef.current
     const journeyElement = journeyRef.current
+    const instagramElement = instagramRef.current
 
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
@@ -152,6 +157,7 @@ const Home = () => {
     if (heroElement) observer.observe(heroElement)
     if (statsElement) observer.observe(statsElement)
     if (journeyElement) observer.observe(journeyElement)
+    if (instagramElement) observer.observe(instagramElement)
 
     // Observe all sections for animations
     const allSections = document.querySelectorAll('section')
@@ -166,6 +172,7 @@ const Home = () => {
       if (heroElement) observer.unobserve(heroElement)
       if (statsElement) observer.unobserve(statsElement)
       if (journeyElement) observer.unobserve(journeyElement)
+      if (instagramElement) observer.unobserve(instagramElement)
       allSections.forEach((section) => observer.unobserve(section))
     }
   }, [animatedStats.pilots])
@@ -378,7 +385,7 @@ const Home = () => {
                 {
                   icon: '💰',
                   title: 'High Salary Career',
-                  description: 'Commercial pilots earn ₹15-50+ lakhs annually with excellent benefits and global opportunities.',
+                  description: 'Commercial pilots earn lakhs annually with excellent benefits and global opportunities.',
                   color: 'from-brand-primary-500 to-brand-primary-700'
                 },
                 {
@@ -678,7 +685,7 @@ const Home = () => {
       </section>
 
       {/* 6️⃣ TRAINING EXPERIENCE / FACILITIES - World-Class Infrastructure */}
-      <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-br from-white via-brand-secondary-50/30 to-white">
+      {/* <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-br from-white via-brand-secondary-50/30 to-white">
         <div className="container mx-auto px-6">
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
@@ -736,7 +743,36 @@ const Home = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
+
+        <section ref={instagramRef} id="instagram" className="py-14 md:py-16 lg:py-20 bg-brand-neutral-50">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+                  <div className="max-w-5xl mx-auto space-y-10">
+                    {/* <InstagramFeed
+                      visible={!!isVisible.instagram}
+                      handle="@VayuVegaAviation"
+                      profileUrl="https://instagram.com/VayuVegaAviation"
+                      limit={6}
+                      fallbackImages={[
+                        confidentPilot,
+                        pilotInCockpit,
+                        teamPilots,
+                        airplaneRunway,
+                        happyPilot,
+                        teamPilots
+                      ]}
+                    /> */}
+      
+                    {/* Official Instagram embed for additional trust / familiar look */}
+                    <div className="pt-4 border-t border-brand-neutral-200">
+                      <InstagramEmbed />
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+
+      
 
       {/* 7️⃣ STUDENT JOURNEY - Global Aviation Career Pathway */}
       <section
@@ -800,7 +836,7 @@ const Home = () => {
                     }`}
                   >
                     <div className="w-full md:w-1/2">
-                      <div className={`bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10 lg:p-12 shadow-2xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-[1.02] border-2 border-slate-100 hover:border-brand-primary-300 group ${
+                      <div className={`bg-gradient-to-br from-white via-brand-secondary-50 to-brand-primary-50 rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10 lg:p-12 shadow-2xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-[1.02] border-2 border-brand-primary-100 hover:border-brand-primary-400 group ${
                         isVisible.journey ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'
                       }`}
                       style={{transitionDelay: `${index * 200}ms`}}
@@ -810,11 +846,15 @@ const Home = () => {
                             {journeyStep.icon}
                           </div>
                           <div>
-                            <div className="text-xs font-normal text-brand-secondary-600 mb-1 sm:mb-2 tracking-wide uppercase group-hover:text-brand-primary-600 transition-colors duration-300">Step {journeyStep.step}</div>
-                            <h3 className="text-lg sm:text-xl font-bold text-slate-900 leading-tight group-hover:text-brand-primary-700 transition-colors duration-300">{journeyStep.title}</h3>
+                            <div className="text-xs font-semibold text-brand-primary-700 mb-1 sm:mb-2 tracking-wide uppercase group-hover:text-brand-secondary-600 transition-colors duration-300">
+                              Step {journeyStep.step}
+                            </div>
+                            <h3 className="text-lg sm:text-xl font-bold text-brand-primary-800 leading-tight group-hover:text-brand-primary-700 transition-colors duration-300">
+                              {journeyStep.title}
+                            </h3>
                           </div>
                         </div>
-                        <p className="text-slate-600 leading-relaxed text-sm sm:text-base group-hover:text-slate-700 transition-colors duration-300">
+                        <p className="text-brand-neutral-800 leading-relaxed text-sm sm:text-base group-hover:text-brand-primary-800 transition-colors duration-300">
                           {journeyStep.description}
                         </p>
                       </div>

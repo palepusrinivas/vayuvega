@@ -5,7 +5,6 @@ import SEO from './SEO'
 import studentImage from '../assest/student.avif'
 import pplImage from '../assest/ppl.jpg'
 import cplImage from '../assest/cpl.jpg'
-import confidentPilot from '../assest/confident-pilot-smiling-front-big-plane.webp'
 
 const TrainigProgram = () => {
   const [isVisible, setIsVisible] = useState({})

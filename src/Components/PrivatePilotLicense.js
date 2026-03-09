@@ -110,7 +110,7 @@ const PrivatePilotLicense = () => {
               {/* Content */}
               <div className="order-1 lg:order-2">
                 <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-8 md:p-10 shadow-xl border border-brand-neutral-200">
-                  <p className="text-base md:text-lg text-brand-neutral-700 leading-relaxed">
+                  <p className="text-base text-justify md:text-lg text-brand-neutral-700 leading-relaxed">
                     The <span className="text-brand-secondary-700">Private Pilot License (PPL)</span> is the next step after the Student Pilot License (SPL), allowing a pilot to fly non-commercially with passengers. Before a candidate can fly solo cross-country or take the PPL flying exam, they must complete the DGCA-mandated Ground School syllabus. These subjects build a strong theoretical foundation to ensure safety, confidence, and regulatory compliance.
                   </p>
                 </div>
@@ -141,7 +141,7 @@ const PrivatePilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                   </svg>
                 </div>
-                <h4 className="text-base md:text-lg font-normal text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Air Regulations</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Air Regulations</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
               <div className="mb-6">
@@ -152,11 +152,11 @@ const PrivatePilotLicense = () => {
                 <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand the legal framework and operational guidelines for safe and regulated flying in Indian and international airspace.</p>
               </div>
               <div>
-                <h5 className="text-lg font-normal text-brand-secondary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-secondary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-700 ml-4">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-900 ml-4">
                   <li className="flex items-start"><span className="text-brand-secondary-600 mr-2 mt-1">✓</span><span>DGCA, ICAO roles and functions</span></li>
                   <li className="flex items-start"><span className="text-brand-secondary-600 mr-2 mt-1">✓</span><span>Civil Aviation Requirements (CARs)</span></li>
                   <li className="flex items-start"><span className="text-brand-secondary-600 mr-2 mt-1">✓</span><span>Airspace classification & separation</span></li>
@@ -187,7 +187,7 @@ const PrivatePilotLicense = () => {
                 <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Learn how to interpret and respond to weather phenomena affecting flight safety and planning.</p>
               </div>
               <div>
-                <h5 className="text-lg font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -211,7 +211,7 @@ const PrivatePilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
                   </svg>
                 </div>
-                <h4 className="text-base md:text-lg font-normal text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Air Navigation</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Air Navigation</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
               <div className="mb-6">
@@ -222,7 +222,7 @@ const PrivatePilotLicense = () => {
                 <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Develop practical skills in navigating aircraft safely from one point to another using visual and instrument-based techniques.</p>
               </div>
               <div>
-                <h5 className="text-lg font-normal text-brand-secondary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-secondary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -246,7 +246,7 @@ const PrivatePilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
                   </svg>
                 </div>
-                <h4 className="text-base md:text-lg font-normal text-brand-neutral-900 group-hover:text-brand-primary-600 transition-colors">Aircraft Technical General & Specific</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-primary-600 transition-colors">Aircraft Technical General & Specific</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
@@ -257,7 +257,7 @@ const PrivatePilotLicense = () => {
                 <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand the structure, components, and functioning of the training aircraft, both generally and type-specific.</p>
               </div>
               <div>
-                <h5 className="text-lg font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -281,7 +281,7 @@ const PrivatePilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
                 </div>
-                <h4 className="text-base md:text-lg font-normal text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Principles of Flight (Aerodynamics)</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Principles of Flight (Aerodynamics)</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
               <div className="mb-6">
@@ -292,7 +292,7 @@ const PrivatePilotLicense = () => {
                 <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Gain in-depth knowledge of how an aircraft flies and the forces acting on it.</p>
               </div>
               <div>
-                <h5 className="text-lg font-normal text-brand-secondary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-secondary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -315,7 +315,7 @@ const PrivatePilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                   </svg>
                 </div>
-                <h4 className="text-base md:text-lg font-normal text-brand-neutral-900 group-hover:text-brand-primary-700 transition-colors">Human Performance & Limitations</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-primary-700 transition-colors">Human Performance & Limitations</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
@@ -326,7 +326,7 @@ const PrivatePilotLicense = () => {
                 <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand physiological and psychological limitations that affect pilot performance.</p>
               </div>
               <div>
-                <h5 className="text-lg font-normal text-brand-primary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -349,7 +349,7 @@ const PrivatePilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.212 0" />
                   </svg>
                 </div>
-                <h4 className="text-base md:text-lg font-normal text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Radio Telephony – RT (Restricted)</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900 group-hover:text-brand-secondary-600 transition-colors">Radio Telephony – RT (Restricted)</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
               <div className="mb-6">
@@ -360,7 +360,7 @@ const PrivatePilotLicense = () => {
                 <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Master effective and clear communication with ATC and other pilots using standard aviation protocols.</p>
               </div>
               <div>
-                <h5 className="text-lg font-normal text-brand-secondary-700 mb-4 flex items-center">
+                <h5 className="text-lg font-bold text-brand-secondary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
@@ -391,7 +391,7 @@ const PrivatePilotLicense = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h4 className="text-base md:text-lg font-normal text-brand-neutral-900">Duration</h4>
+                <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900">Duration</h4>
               </div>
               <div className="h-px bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
               <p className="text-base md:text-lg text-brand-neutral-700 leading-relaxed mb-4">
@@ -411,7 +411,7 @@ const PrivatePilotLicense = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                 </svg>
               </div>
-              <h4 className="text-base md:text-lg font-normal text-brand-neutral-900">Why Ground School Matters</h4>
+              <h4 className="text-base md:text-lg  font-bold text-brand-neutral-900">Why Ground School Matters</h4>
             </div>
             <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
             <p className="text-base md:text-lg text-brand-neutral-800 font-normal mb-6">

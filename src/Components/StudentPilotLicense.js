@@ -110,7 +110,7 @@ const StudentPilotLicense = () => {
               {/* Content */}
               <div className="order-1 lg:order-2">
                 <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-8 md:p-10 shadow-xl border border-brand-neutral-200">
-                  <p className="text-base md:text-lg text-brand-neutral-700 leading-relaxed">
+                  <p className="text-base text-justify md:text-lg text-brand-neutral-700 leading-relaxed">
                     The <span className="text-brand-primary-700">Student Pilot License (SPL)</span> is the first step toward becoming a pilot. Before starting solo flight, students must pass oral/written exams in these core theoretical subjects, assessed by the <span className="text-brand-primary-700">Chief Flying Instructor (CFI)</span> or DGCA-authorized examiner.
                   </p>
                 </div>
@@ -145,18 +145,18 @@ const StudentPilotLicense = () => {
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-sm text-brand-neutral-700 leading-relaxed ml-4">Understand the basic rules governing civil aviation in India and international skies.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand the basic rules governing civil aviation in India and international skies.</p>
               </div>
               <div>
                 <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-700 ml-4">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-900 ml-4">
                   <li className="flex items-start">
                     <span className="text-brand-primary-600 mr-2 mt-1">✓</span>
                     <span>ICAO (International Civil Aviation Organization) – role and objectives</span>
@@ -209,14 +209,14 @@ const StudentPilotLicense = () => {
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-sm text-brand-neutral-700 leading-relaxed ml-4">Gain foundational knowledge about weather and its impact on flying.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Gain foundational knowledge about weather and its impact on flying.</p>
               </div>
               <div>
                 <h5 className="text-lg font-bold text-brand-secondary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-700 ml-4">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-900 ml-4">
                   <li className="flex items-start">
                     <span className="text-brand-secondary-600 mr-2 mt-1">✓</span>
                     <span>Atmosphere layers and pressure systems</span>
@@ -265,18 +265,18 @@ const StudentPilotLicense = () => {
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-sm text-brand-neutral-700 leading-relaxed ml-4">Understand how to navigate and position the aircraft using visual references and basic instruments.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand how to navigate and position the aircraft using visual references and basic instruments.</p>
               </div>
               <div>
                 <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-700 ml-4">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-900 ml-4">
                   <li className="flex items-start">
                     <span className="text-brand-primary-600 mr-2 mt-1">✓</span>
                     <span>Compass and headings (True North, Magnetic North, Variation)</span>
@@ -329,14 +329,14 @@ const StudentPilotLicense = () => {
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-sm text-brand-neutral-700 leading-relaxed ml-4">Familiarize with the primary systems, controls, and structure of a light training aircraft.</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Familiarize with the primary systems, controls, and structure of a light training aircraft.</p>
               </div>
               <div>
                 <h5 className="text-lg font-bold text-brand-secondary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-secondary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-700 ml-4">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-900 ml-4">
                   <li className="flex items-start">
                     <span className="text-brand-secondary-600 mr-2 mt-1">✓</span>
                     <span>Types of aircraft (high-wing, low-wing, tricycle gear, etc.)</span>
@@ -388,18 +388,18 @@ const StudentPilotLicense = () => {
               </div>
               <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
               <div className="mb-6">
-                <h5 className="text-base font-bold text-brand-primary-700 mb-3 flex items-center">
+                <h5 className="text-lg font-bold text-brand-primary-700 mb-3 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Objective:
                 </h5>
-                <p className="text-sm text-brand-neutral-700 leading-relaxed ml-4">Understand basic aviation communication procedures between aircraft and Air Traffic Control (ATC).</p>
+                <p className="text-lg text-brand-neutral-700 leading-relaxed ml-4">Understand basic aviation communication procedures between aircraft and Air Traffic Control (ATC).</p>
               </div>
               <div>
                 <h5 className="text-lg font-bold text-brand-primary-700 mb-4 flex items-center">
                   <span className="w-2 h-2 bg-brand-primary-600 rounded-full mr-2"></span>
                   Topics Covered:
                 </h5>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-700 ml-4">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-brand-neutral-900 ml-4">
                   <li className="flex items-start">
                     <span className="text-brand-primary-600 mr-2 mt-1">✓</span>
                     <span>Standard phraseology and radio procedures</span>

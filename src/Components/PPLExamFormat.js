@@ -121,7 +121,7 @@ const PPLExamFormat = () => {
               {/* Content */}
               <div className="order-1 lg:order-2">
                 <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-8 md:p-10 shadow-xl border border-brand-neutral-200">
-                  <p className="text-sm md:text-base text-brand-neutral-700 leading-relaxed">
+                  <p className="text-sm text-justify md:text-base text-brand-neutral-700 leading-relaxed">
                     The PPL exam is divided into written theory exams and practical flight tests. The written exams consist of a series of papers designed to assess the candidate's knowledge in various subjects required for private flying.
                   </p>
                 </div>
@@ -427,32 +427,32 @@ const PPLExamFormat = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                     </svg>
                   </div>
-                  <h4 className="text-sm md:text-base font-normal text-brand-neutral-900">General Eligibility</h4>
+                  <h4 className="text-sm md:text-base font-bold text-brand-neutral-900">General Eligibility</h4>
                 </div>
-                <div className="h-px bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
+                <div className="h-px  bg-gradient-to-r from-brand-secondary-200 via-brand-secondary-400 to-transparent mb-6"></div>
                 <ul className="space-y-4">
                   <li className="flex items-start">
                     <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
                     <div>
-                      <span className="text-brand-neutral-900">Age:</span> The candidate must be at least <span className="text-brand-secondary-600">17 years old</span>.
+                      <span className="text-justify text-brand-neutral-900">Age:</span> The candidate must be at least <span className="text-brand-secondary-600">17 years old</span>.
                     </div>
                   </li>
                   <li className="flex items-start">
                     <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
-                    <div>
-                      <span className="text-brand-neutral-900">Medical Fitness:</span> The candidate must hold a valid <span className="text-brand-secondary-600">Class 2 Medical Certificate</span> issued by a DGCA-authorized medical examiner.
+                    <div className='text-justify'>
+                      <span className=" text-brand-neutral-900">Medical Fitness:</span> The candidate must hold a valid <span className="text-brand-secondary-600">Class 2 Medical Certificate</span> issued by a DGCA-authorized medical examiner.
                     </div>
                   </li>
                   <li className="flex items-start">
                     <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
-                    <div>
-                      <span className="text-brand-neutral-900">Educational Qualification:</span> The candidate must have passed at least the <span className="text-brand-secondary-600">10+2 level</span> of education with Physics and Mathematics from a recognized board.
+                    <div className='text-justify'> 
+                      <span className=" text-brand-neutral-900">Educational Qualification:</span> The candidate must have passed at least the <span className="text-brand-secondary-600">10+2 level</span> of education with Physics and Mathematics from a recognized board.
                     </div>
                   </li>
                   <li className="flex items-start">
                     <span className="text-brand-secondary-600 mr-3 mt-1 font-normal text-lg">✓</span>
-                    <div>
-                      <span className="text-brand-neutral-900">Language Proficiency:</span> The candidate must be proficient in English (spoken and written), as it is the language of communication in aviation.
+                    <div className='text-justify'>
+                      <span className=" text-brand-neutral-900">Language Proficiency:</span> The candidate must be proficient in English (spoken and written), as it is the language of communication in aviation.
                     </div>
                   </li>
                 </ul>
@@ -466,10 +466,10 @@ const PPLExamFormat = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
                     </svg>
                   </div>
-                  <h4 className="text-sm md:text-base font-normal text-brand-neutral-900">Flying Experience Requirements</h4>
+                  <h4 className="text-sm md:text-base font-bold text-brand-neutral-900">Flying Experience Requirements</h4>
                 </div>
                 <div className="h-px bg-gradient-to-r from-brand-primary-200 via-brand-primary-400 to-transparent mb-6"></div>
-                <p className="text-base text-brand-neutral-700 mb-4">
+                <p className="text-base text-brand-neutral-900 mb-4">
                   A minimum of <span className="text-brand-primary-700 text-lg">40 hours</span> of flight time, which includes:
                 </p>
                 <ul className="space-y-3">
@@ -494,7 +494,7 @@ const PPLExamFormat = () => {
                 <div className="mt-6 pt-6 border-t border-brand-neutral-200">
                   <h5 className="font-normal text-brand-neutral-900 mb-3">Ground School Requirements:</h5>
                   <p className="text-brand-neutral-700 mb-3">The candidate must complete ground training in subjects such as:</p>
-                  <ul className="space-y-2 text-brand-neutral-700">
+                  <ul className="space-y-2 text-brand-neutral-900">
                     <li className="flex items-start">
                       <span className="text-brand-primary-600 mr-2">✓</span>
                       <span>Air Regulation, Aviation Meteorology, Air Navigation, Technical Block, Flight Training</span>
@@ -504,7 +504,7 @@ const PPLExamFormat = () => {
 
                 <div className="mt-6 pt-6 border-t border-brand-neutral-200">
                   <h5 className="font-normal text-brand-neutral-900 mb-3">Examination:</h5>
-                  <p className="text-brand-neutral-700">The candidate must pass the DGCA's written exams and undergo a flight test (Skill Test) conducted by a DGCA examiner.</p>
+                  <p className="text-brand-neutral-900">The candidate must pass the DGCA's written exams and undergo a flight test (Skill Test) conducted by a DGCA examiner.</p>
                 </div>
               </div>
             </div>

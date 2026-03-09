@@ -182,10 +182,10 @@ const Blogs = () => {
                     </div>
                   </div>
                   <div className="p-8 md:p-10 flex flex-col justify-center">
-                    <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-brand-neutral-900 leading-tight mb-4">
+                    <h2 className="text-xl  md:text-2xl lg:text-3xl font-bold text-brand-neutral-900 leading-tight mb-4">
                       {featuredBlog.title}
                     </h2>
-                    <p className="text-brand-neutral-600 leading-relaxed mb-6">
+                    <p className="text-brand-neutral-600  text-justifyleading-relaxed mb-6">
                       {featuredBlog.excerpt}
                     </p>
                     <p className="text-sm text-brand-neutral-500 mb-6">

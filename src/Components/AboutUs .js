@@ -207,12 +207,12 @@ const AboutUs = () => {
                     </svg>
                   </span>
                 </Link>
-                <Link
+                {/* <Link
                   to="/TrainingProgram"
                   className="w-full sm:w-auto px-8 sm:px-12 py-4 sm:py-5 bg-transparent border-2 border-white text-white font-bold text-sm sm:text-base rounded-xl hover:bg-white/20 hover:border-white transition-all duration-300 shadow-xl hover:-translate-y-1 transform backdrop-blur-sm text-center"
                 >
                   Explore Programs
-                </Link>
+                </Link> */}
               </div>
 
               {/* Professional Stats Grid */}
@@ -283,7 +283,7 @@ const AboutUs = () => {
                     <div className="w-20 h-1 bg-gradient-to-r from-brand-primary-600 to-brand-secondary-600 rounded-full mb-4"></div>
                   </div>
                   
-                  <div className="space-y-4 text-base text-black leading-relaxed">
+                  <div className="space-y-4 text-base text-black leading-relaxed text-justify">
                     <p>
                       At <span className="text-brand-primary-900 font-bold">Vayu Vega Aviation Academy</span>, we don't just teach aviation—we live it. 
                       Unlike traditional flight schools, our licensed commercial pilots don't just lecture—they 
@@ -362,7 +362,7 @@ const AboutUs = () => {
                       <div className="w-12 sm:w-16 h-0.5 bg-gradient-to-r from-brand-primary-600 to-transparent"></div>
                     </div>
                   </div>
-                  <p className="text-sm sm:text-base text-black leading-relaxed mb-4 sm:mb-6">
+                  <p className="text-sm sm:text-base text-black leading-relaxed mb-4 sm:mb-6 text-justify">
                     To deliver hands-on, real-world aviation education guided by experienced, licensed pilots. 
                     We maintain small, focused class sizes (maximum 10 students) that promote personalized mentorship, interactive learning, and 
                     industry-ready skills that go beyond textbooks.
@@ -390,7 +390,7 @@ const AboutUs = () => {
                       <div className="w-12 sm:w-16 h-0.5 bg-gradient-to-r from-brand-secondary-600 to-transparent"></div>
                     </div>
                   </div>
-                  <p className="text-sm sm:text-base text-black leading-relaxed mb-4 sm:mb-6">
+                  <p className="text-sm sm:text-base text-black leading-relaxed mb-4 sm:mb-6 text-justify">
                     To redefine aviation training by bridging the gap between theory and practice. 
                     We empower every student to soar as a confident, industry-ready aviation professional, equipped with real-world experience, 
                     decision-making skills, and the mindset of a commercial pilot from day one.
@@ -405,12 +405,12 @@ const AboutUs = () => {
 
               {/* CTA Section */}
               <div className="mt-10 text-center">
-                <Link
+                {/* <Link
                   to="/TrainingProgram"
                   className="inline-block px-10 py-4 bg-gradient-to-r from-brand-primary-600 to-brand-secondary-600 text-white font-bold text-base rounded-xl hover:from-brand-primary-700 hover:to-brand-secondary-700 transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-1 transform"
                 >
                   Explore Our Training Programs →
-                </Link>
+                </Link> */}
               </div>
             </div>
           </div>
@@ -596,7 +596,7 @@ const AboutUs = () => {
                     <h3 className="text-lg md:text-xl font-bold text-brand-neutral-900 mb-6">
                       Beyond Textbooks: Real Aviation Experience
                     </h3>
-                    <div className="space-y-4 text-sm text-black  leading-relaxed">
+                    <div className="space-y-4 text-sm text-black  leading-relaxed text-justify">
                       <p>
                         Our personalized approach creates a deeper understanding of aviatio beyond textbook knowledge. 
                         Students are guided by active pilots who are currently flying and deeply connected with the aviation industry.

@@ -6,7 +6,7 @@ import ScrollToTop from './Components/ScrollToTop';
 
 function App() {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col font-sans">
       <ScrollToTop />
       <Header/>
       <main className="flex-grow">
